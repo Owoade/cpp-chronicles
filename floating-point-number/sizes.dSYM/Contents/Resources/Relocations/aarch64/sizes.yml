@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/owoade/Desktop/growth/cpp-chronicles/floating-point-number/sizes'
+relocations:     []
+...
